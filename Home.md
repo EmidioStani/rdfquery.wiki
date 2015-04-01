@@ -7,7 +7,7 @@ Creating a Databank by Hand
 
 You can create a databank by hand using the syntax:
 
-$.rdf.databank(array[, options])
+`$.rdf.databank(array[, options])`
 
 The array that you pass to $.rdf.databank() can be an array of strings or an array of $.rdf.triple objects. For example, you can do:
 
